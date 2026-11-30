@@ -124,6 +124,7 @@ También he trabajado con **XML y .NET**, navegación con **Jetpack Navigation C
 | Proyecto | Qué he desarrollado | Tecnologías principales |
 | --- | --- | --- |
 | [**FitnessApp**](https://github.com/XavierHR1/FitnessApp) | Aplicación Android para consultar ejercicios desde una API, registrar el peso, calcular el IMC y gestionar un perfil local. | Kotlin · Jetpack Compose · Retrofit · Coil · SharedPreferences · JUnit |
+| [**GameShelf**](https://github.com/XavierHR1/GameShelf) | Catálogo de videojuegos en desarrollo con búsqueda, filtros, ordenación y vistas de lista/cuadrícula; la interfaz del catálogo puede explorarse desde la vista previa de Xcode. | Swift · SwiftUI · Foundation · Xcode |
 | [**HorseApp**](https://github.com/XavierHR1/HorseApp) | Aplicación Android con un listado de caballos sincronizado en tiempo real mediante Cloud Firestore. | Kotlin · Jetpack Compose · Material 3 · Firebase Firestore |
 | [**BMI Jetpack Composer**](https://github.com/XavierHR1/BMI-Jetpack-Composer) | Aplicación Android para calcular el índice de masa corporal. | Kotlin · Jetpack Compose |
 | [**Frases de M. Rajoy**](https://github.com/XavierHR1/FrasesdeMRajoy) | Aplicación Android que muestra una frase aleatoria al pulsar un botón. | Kotlin · Android · XML |
