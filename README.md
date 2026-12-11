@@ -85,9 +85,9 @@ Soy estudiante del **Grado Superior de Desarrollo de Aplicaciones Multiplataform
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-icons/testing-v4-20261123-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/tech-icons/testing-v4-20261123-light.png">
-    <img src="assets/tech-icons/testing-v4-20261123-light.png" alt="Iconos y nombres: Playwright y Storybook" width="800">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-icons/testing-postman-20261211-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/tech-icons/testing-postman-20261211-light.png">
+    <img src="assets/tech-icons/testing-postman-20261211-light.png" alt="Iconos y nombres: Playwright, Storybook y Postman" width="800">
   </picture>
 </p>
 
